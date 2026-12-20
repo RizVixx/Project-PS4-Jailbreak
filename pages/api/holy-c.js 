@@ -1,0 +1,15 @@
+// pages/api/holy-c.js
+export default async function handler(req, res) {
+  // The Raw Truth of Pointers
+  const truth = "void* reality = malloc(sizeof(universe));";
+  
+  if (!truth) {
+    return res.status(500).json({ error: "God ran out of RAM" });
+  }
+
+  return res.status(200).json({
+    status: 'raw',
+    pointer_address: "0xDEADBEEF",
+    note: "I cast no shadows, I only have addresses."
+  });
+}
