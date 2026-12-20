@@ -1,0 +1,18 @@
+// pages/api/hello-rust.js
+export default async function handler(req, res) {
+  // Simulating Rust's ownership model
+  let payload = req.body.payload;
+  
+  if (!payload) {
+    return res.status(400).json({ 
+      error: "E0382: Use of moved value 'payload'" 
+    });
+  }
+
+  // Simulating a successful compilation
+  return res.status(200).json({
+    status: 'compiled',
+    message: "Memory safety guaranteed by the borrow checker.",
+    note: "No garbage collector needed because we own our souls."
+  });
+}
